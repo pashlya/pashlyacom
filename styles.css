@@ -197,6 +197,8 @@ a { color: inherit; }
 .shots__track a { flex: none; transition: transform 0.15s ease; }
 .shots__track a:hover { transform: translateY(-6px); }
 .shots__track img { height: min(60vh, 34rem); width: auto; }
+.shots__title { padding: 1rem 1rem 0; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.15em; }
+.shots--wide img { height: auto; width: min(85vw, 48rem); }
 
 /* feature lists */
 .features { display: grid; grid-template-columns: 1fr; }
@@ -217,6 +219,7 @@ a { color: inherit; }
 @media (min-width: 52rem) {
   .features { grid-template-columns: 1fr 1fr; }
   .feature-block--no { border-bottom: var(--border); border-left: var(--border); }
+  .feature-block--no:nth-child(odd) { grid-column: 1 / -1; border-left: 0; }
 }
 
 /* ---------- lightbox ---------- */
