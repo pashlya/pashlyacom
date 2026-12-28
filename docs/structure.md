@@ -32,7 +32,7 @@ plus a link in the footer. No separate /contact page — YAGNI.
 Shared layout per app:
 
 - Hero: app name + tagline + App Store badge (App Store link per app, see AGENTS.md)
-- Screenshots: gallery from `sources/assets/images/galleryNN/`
+- Screenshots: gallery from `sources/assets/images/galleryNN/`; Happened instead has three labelled strips (iPhone, iPad, Mac) in `assets/happened/`
 - Features: bullet list, copied/rewritten from `sources/index.html`
 - "All apps" link back to /
 
