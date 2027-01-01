@@ -6,7 +6,7 @@ URL structure with subpages per project. No builder, hand-written pages.
 
 ```
 /                  — landing: project list (hero + cards)
-/savior/           — Savior page
+/savior/           — Savior page (hidden, delisted from App Store; content kept)
 /timple/           — Timple (Simple Timer) page
 /happened/         — Happened page
 /privacy/          — Privacy Policy
@@ -17,11 +17,11 @@ Every page shares: header (logo → /, nav links) and footer (privacy, contact).
 
 ## / — landing
 
-Minimal: brand hero + a nicely designed list of the three projects.
+Minimal: brand hero + a nicely designed list of the listed projects (currently Timple and Happened).
 One card per app: name, one-line tagline, App Store badge, maybe a screenshot teaser.
 
-- Savior — budget tracker. "The key to saving money is simple: spend less than you earn."
-- Timple — "The Simplest Timer. Count your intervals and stay healthy, mindful, and happy!"
+- Savior *(hidden — delisted from App Store)* — budget tracker. "The key to saving money is simple: spend less than you earn."
+- Timple — "The most overdesigned timer. Count your intervals and stay healthy, mindful, and happy!"
 - Happened — event logging. "Log events happening in your life with one simple tap."
 
 Contact: keep as a section at the bottom of the landing (form via Formspree),
