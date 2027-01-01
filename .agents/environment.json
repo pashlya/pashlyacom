@@ -1,0 +1,9 @@
+{
+  "install": "command -v python3 >/dev/null && python3 -c \"from pathlib import Path; assert all((Path(p)).is_file() for p in ['index.html', 'styles.css', 'lightbox.js'])\" && (command -v node >/dev/null && node --check lightbox.js || true)",
+  "terminals": [
+    {
+      "name": "Preview Server",
+      "command": "python3 -m http.server 8000 --bind 127.0.0.1"
+    }
+  ]
+}
